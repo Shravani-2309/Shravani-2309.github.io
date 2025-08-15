@@ -1,12 +1,5 @@
 # shravani-2309.github.io
+# Shravani Beenaboina — Portfolio
 
-Personal portfolio for **Shravani Beenaboina**. Built as a simple, fast GitHub Pages site.
+This is my personal portfolio website hosted on **GitHub Pages**, showcasing my skills, projects, experience, and certifications.
 
-## Deploy
-
-1. Create a new public repo named **Shravani-2309.github.io** in your GitHub account.
-2. Upload the files from this folder (or just upload the provided ZIP).
-3. Commit to the `main` branch. GitHub Pages will publish automatically.
-4. Your site will be live at: https://shravani-2309.github.io
-
-You can edit `index.html`, `style.css`, and `script.js` anytime and push changes.
